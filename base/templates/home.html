@@ -1,728 +1,81 @@
-{% load static %}
-<!DOCTYPE html>
+{% load static %}<!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Ananya Yadav | Portfolio</title>
-
-    <link rel="stylesheet" href="{% static 'css/style.css' %}">
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananya Yadav | AI &amp; Software Developer</title>
+  <meta name="description" content="Portfolio of Ananya Yadav, B.Tech CSE (Artificial Intelligence) student graduating in 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
-
 <body>
-
-    <!-- ================= Navbar ================= -->
-
-    <nav id="navbar" class="flex s-around bg-color">
-
-        <div class="left-nav">
-            <h2 class="t-white">Portfolio</h2>
-        </div>
-
-        <div class="right-nav">
-
-            <ul class="flex">
-
-                <li>
-                    <a href="#home" class="t-white roboto">
-                        Home
-                        <i class="fa-solid fa-house"></i>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#about" class="t-white roboto">
-                        About
-                        <i class="fa-solid fa-user"></i>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#skills" class="t-white roboto">
-                        Skills
-                        <i class="fa-solid fa-code"></i>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#projects" class="t-white roboto">
-                        Projects
-                        <i class="fa-solid fa-diagram-project"></i>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#contact" class="t-white roboto">
-                        Contact
-                        <i class="fa-solid fa-envelope"></i>
-                    </a>
-                </li>
-
-            </ul>
-
-        </div>
-
-    </nav>
-
-
-
-    <!-- ================= Home ================= -->
-
-    <section id="home" class="flex s-around m-auto">
-
-        <div class="home-left flex items-center">
-
-            <div class="home-content">
-
-                <h6 class="poppins">
-                    Hello, I'm
-                </h6>
-
-                <h1 class="t-white">
-                    Ananya Yadav
-                </h1>
-
-                <h4 class="poppins">
-                    Software Developer | Machine Learning Enthusiast
-                </h4>
-
-                <p class="t-white poppins">
-
-                    Aspiring Software Developer with hands-on experience in
-                    Python, Machine Learning, Full-Stack Development,
-                    Data Analysis and Django.
-
-                    Passionate about building AI-powered applications,
-                    responsive web solutions and solving real-world
-                    problems using modern technologies.
-
-                </p>
-
-                <br>
-
-                <a href="{% static 'pdf/Ananya_Yadav_Resume.pdf' %}"
-                    target="_blank">
-
-                    <button class="btn poppins">
-
-                        <i class="fa-solid fa-file"></i>
-
-                        Resume
-
-                    </button>
-
-                </a>
-
-                &nbsp;
-
-                <a href="mailto:yananya012@gmail.com">
-
-                    <button class="btn live poppins">
-
-                        <i class="fa-solid fa-paper-plane"></i>
-
-                        Let's Talk
-
-                    </button>
-
-                </a>
-
-            </div>
-
-        </div>
-
-
-
-        <div class="home-right flex s-center items-center">
-
-            <div class="circle">
-
-                <img src="{% static 'images/mypic.jpg' %}"
-                    alt="Ananya Yadav">
-
-            </div>
-
-        </div>
-
-    </section>
-    <!-- ================= ABOUT SECTION ================= -->
-
-<section id="about">
-
-    <h1 class="t-center my-2 t-white f-2">About Me</h1>
-
-    <div class="about-container flex s-around">
-
-        <div class="about-left flex s-center items-center">
-
-            <img src="{% static 'images/dog.png' %}" alt="About Image">
-
-        </div>
-
-        <div class="about-right flex">
-
-            <div class="about-content">
-
-                <h1 class="t-white m-b-1 poppins">
-                    Ananya Yadav
-                </h1>
-
-                <p class="t-white poppins">
-
-                    I am a B.Tech Computer Science & Engineering
-                    (Artificial Intelligence) student at
-                    Babu Banarasi Das University, Lucknow.
-
-                    I am passionate about Software Development,
-                    Machine Learning, Data Analysis and Full Stack
-                    Web Development.
-
-                    I enjoy building AI-powered applications,
-                    responsive websites and solving real-world
-                    problems using Python, Django, React.js,
-                    Scikit-learn and MySQL.
-
-                    I continuously learn new technologies and
-                    strive to improve my programming,
-                    problem-solving and development skills.
-
-                </p>
-
-                <a href="#contact" class="btn">
-                    Hire Me
-                </a>
-
-            </div>
-
-        </div>
-
+<header class="nav">
+  <a class="brand" href="#home">Ananya<span>.</span></a>
+  <input type="checkbox" id="menu" aria-label="Toggle navigation">
+  <label for="menu" class="burger" aria-hidden="true"><i class="fa-solid fa-bars"></i></label>
+  <nav aria-label="Main"><ul><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#training">Training</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <div class="wrap hero-grid">
+    <div class="rise">
+      <p class="pill">Open to internships and entry-level roles</p>
+      <h1>Ananya Yadav</h1>
+      <p class="role">Computer Science (AI) student building AI applications, predictive models and responsive websites.</p>
+      <div class="actions"><a class="btn btn-primary" href="{% static 'pdf/Ananya_Yadav_Resume.pdf' %}" download="Ananya_Yadav_Resume.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i> Download resume</a><a class="btn btn-ghost" href="#projects">View projects</a></div>
+      <div class="social"><a class="" href="https://github.com/yananya012-svg" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a><a class="" href="https://www.linkedin.com/in/ananya-yadav-41610229a" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a></div>
     </div>
-
+    <div class="portrait rise"><img src="{% static 'images/mypic.jpg' %}" alt="Illustration of a developer working on a laptop" width="554" height="554"></div>
+  </div>
+  <ul class="wrap stats">
+    <li><strong>8.5</strong>CGPA out of 10</li><li><strong>2027</strong>B.Tech graduation</li>
+    <li><strong>1st</strong>Hackwave Hackathon</li><li><strong>Top 30</strong>IBM Hackveda, 200+ participants</li>
+  </ul>
 </section>
-
-
-
-
-
-<!-- ================= SKILLS SECTION ================= -->
-
-<section id="skills">
-
-    <h1 class="t-center my-2 t-white f-2">
-
-        Technical Skills
-
-    </h1>
-
-    <div class="services-container flex s-around h-50">
-
-        <div class="skills-left flex s-center items-center">
-
-            <img src="{% static 'images/pro.png' %}" alt="Skills">
-
-        </div>
-
-        <div class="skills-right flex items-center">
-
-            <div class="skillss-container">
-
-                <div class="python bar p-relative">
-
-                    <span class="bar-content left t-white">
-                        Python
-                    </span>
-
-                    <span class="bar-content right-skills t-white">
-                        95%
-                    </span>
-
-                </div>
-
-                <div class="html bar p-relative">
-
-                    <span class="bar-content left t-white">
-                        HTML5
-                    </span>
-
-                    <span class="bar-content right-skills t-white">
-                        95%
-                    </span>
-
-                </div>
-
-                <div class="css bar p-relative">
-
-                    <span class="bar-content left t-white">
-                        CSS3
-                    </span>
-
-                    <span class="bar-content right-skills t-white">
-                        90%
-                    </span>
-
-                </div>
-
-                <div class="js bar p-relative">
-
-                    <span class="bar-content left t-white">
-                        JavaScript
-                    </span>
-
-                    <span class="bar-content right-skills t-white">
-                        85%
-                    </span>
-
-                </div>
-
-                <div class="java bar p-relative">
-
-                    <span class="bar-content left t-white">
-                        Django
-                    </span>
-
-                    <span class="bar-content right-skills t-white">
-                        90%
-                    </span>
-
-                </div>
-
-                <div class="mysql bar p-relative">
-
-                    <span class="bar-content left t-white">
-                        MySQL
-                    </span>
-
-                    <span class="bar-content right-skills t-white">
-                        85%
-                    </span>
-
-                </div>
-
-                <div class="learning bar p-relative">
-
-                    <span class="bar-content left t-white">
-                        Machine Learning
-                    </span>
-
-                    <span class="bar-content right-skills t-white">
-                        90%
-                    </span>
-
-                </div>
-
-                <div class="learning bar p-relative">
-
-                    <span class="bar-content left t-white">
-                        React.js
-                    </span>
-
-                    <span class="bar-content right-skills t-white">
-                        85%
-                    </span>
-
-                </div>
-
-                <div class="learning bar p-relative">
-
-                    <span class="bar-content left t-white">
-                        Power BI
-                    </span>
-
-                    <span class="bar-content right-skills t-white">
-                        80%
-                    </span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- ================= PROJECTS SECTION ================= -->
-
-<section id="projects">
-
-    <h1 class="t-center my-2 t-white f-2">
-        My Projects
-    </h1>
-
-    <div class="projects-container flex s-center">
-
-        <!-- Project 1 -->
-
-        <div class="projects-item flex f-col s-center items-center">
-
-            <h1 class="t-white poppins">
-                LifeSync – AI Health & Lifestyle Prediction System
-            </h1>
-
-            <p class="t-white poppins">
-
-                Developed an AI-powered healthcare application using
-                Python, Scikit-learn, Pandas, NumPy, Matplotlib and Plotly.
-
-                Implemented data preprocessing, feature engineering,
-                machine learning models and interactive visualizations
-                to provide personalized health and lifestyle predictions.
-
-            </p>
-
-            <div class="buttons flex s-around">
-
-                <a href="https://github.com/yananya012-svg"
-                    target="_blank"
-                    class="btn mx-1 m-top">
-
-                    GitHub
-
-                </a>
-
-                <a href="#"
-                    target="_blank"
-                    class="btn m-top live">
-
-                    Live Demo
-
-                </a>
-
-            </div>
-
-        </div>
-
-
-
-        <!-- Project 2 -->
-
-        <div class="projects-item flex f-col s-center items-center">
-
-            <h1 class="t-white poppins">
-
-                E-Commerce Website
-
-            </h1>
-
-            <p class="t-white poppins">
-
-                Built a responsive E-Commerce application using
-                React.js, JavaScript, HTML5 and CSS3.
-
-                Features include product listing,
-                category filtering,
-                search functionality,
-                shopping cart
-                and responsive UI.
-
-            </p>
-
-            <div class="buttons flex s-around">
-
-                <a href="https://github.com/yananya012-svg"
-                    target="_blank"
-                    class="btn mx-1 m-top">
-
-                    GitHub
-
-                </a>
-
-                <a href="#"
-                    target="_blank"
-                    class="btn m-top live">
-
-                    Live Demo
-
-                </a>
-
-            </div>
-
-        </div>
-
-
-
-        <!-- Project 3 -->
-
-        <div class="projects-item flex f-col s-center items-center">
-
-            <h1 class="t-white poppins">
-
-                Personal Portfolio Website
-
-            </h1>
-
-            <p class="t-white poppins">
-
-                Designed and developed a responsive portfolio website
-                using Django, HTML5, CSS3 and Bootstrap.
-
-                Showcases projects,
-                certifications,
-                technical skills,
-                achievements,
-                GitHub,
-                LinkedIn,
-                contact form
-                and resume download.
-
-            </p>
-
-            <div class="buttons flex s-around">
-
-                <a href="https://github.com/yananya012-svg"
-                    target="_blank"
-                    class="btn mx-1 m-top">
-
-                    GitHub
-
-                </a>
-
-                <a href="#"
-                    target="_blank"
-                    class="btn m-top live">
-
-                    Live Demo
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- ================= CONTACT SECTION ================= -->
-
-<section id="contact" class="m-b-1">
-
-    <h1 class="t-center my-2 t-white f-2">
-        Contact Me
-    </h1>
-
-    <div class="contact-container flex s-around items-center">
-
-        <div class="form" id="contactForm">
-
-            <form method="post">
-
-                {% csrf_token %}
-
-                <div class="name form-div">
-
-                    <input
-                        type="text"
-                        name="name"
-                        class="poppins"
-                        placeholder="Enter Your Name"
-                        required>
-
-                </div>
-
-                <div class="email form-div">
-
-                    <input
-                        type="email"
-                        name="email"
-                        class="poppins"
-                        placeholder="Enter Your Email"
-                        required>
-
-                </div>
-
-                <div class="phone form-div">
-
-                    <input
-                        type="tel"
-                        name="number"
-                        class="poppins"
-                        placeholder="Enter Your Phone Number"
-                        required>
-
-                </div>
-
-                <div class="textarea form-div">
-
-                    <textarea
-                        name="content"
-                        rows="8"
-                        class="poppins"
-                        placeholder="Write your message..."
-                        required></textarea>
-
-                </div>
-
-                <button type="submit" class="btn poppins">
-
-                    <i class="fa-solid fa-paper-plane"></i>
-                    Send Message
-
-                </button>
-
-            </form>
-
-        </div>
-
-    </div>
-
-    <br><br>
-
-    <div class="contact-info t-center">
-
-        <h2 class="t-white">Get In Touch</h2>
-
-        <br>
-
-        <p class="t-white">
-
-            <i class="fa-solid fa-envelope"></i>
-
-            yananya012@gmail.com
-
-        </p>
-
-        <br>
-
-        <p class="t-white">
-
-            <i class="fa-solid fa-phone"></i>
-
-            +91 XXXXXXXXXX
-
-        </p>
-
-        <br>
-
-        <p class="t-white">
-
-            <i class="fa-solid fa-location-dot"></i>
-
-            Lucknow, Uttar Pradesh, India
-
-        </p>
-
-    </div>
-
-</section>
-<!-- ================= FOOTER ================= -->
-
-<footer id="footer">
-
-    <div class="footer-container">
-
-        <h2 class="t-white t-center">
-            Ananya Yadav
-        </h2>
-
-        <p class="t-center t-white poppins">
-
-            Software Developer • Machine Learning Enthusiast • Data Analyst
-
-        </p>
-
-        <ul class="flex s-center w-80 m-auto my-2">
-
-            <li>
-                <a href="#home" class="poppins">
-                    Home
-                </a>
-            </li>
-
-            <li>
-                <a href="#about" class="poppins">
-                    About
-                </a>
-            </li>
-
-            <li>
-                <a href="#skills" class="poppins">
-                    Skills
-                </a>
-            </li>
-
-            <li>
-                <a href="#projects" class="poppins">
-                    Projects
-                </a>
-            </li>
-
-            <li>
-                <a href="#contact" class="poppins">
-                    Contact
-                </a>
-            </li>
-
-        </ul>
-
-        <ul class="flex s-center font-awesome">
-
-            <!-- GitHub -->
-
-            <a href="https://github.com/yananya012-svg"
-                target="_blank">
-
-                <li>
-                    <i class="fab fa-github"></i>
-                </li>
-
-            </a>
-
-            <!-- LinkedIn -->
-
-            <a href="https://www.linkedin.com/in/ananya-yadav-41610229a"
-                target="_blank">
-
-                <li>
-                    <i class="fab fa-linkedin"></i>
-                </li>
-
-            </a>
-
-            <!-- Email -->
-
-            <a href="mailto:yananya012@gmail.com">
-
-                <li>
-                    <i class="fas fa-envelope"></i>
-                </li>
-
-            </a>
-
-        </ul>
-
-        <br>
-
-        <a href="{% static 'pdf/Ananya_Yadav_Resume.pdf' %}"
-            target="_blank">
-
-            <button class="btn">
-
-                Download Resume
-
-            </button>
-
-        </a>
-
-        <br><br>
-
-        <p class="t-center poppins">
-
-            © 2026 Ananya Yadav | All Rights Reserved.
-
-        </p>
-
-    </div>
-
-</footer>
-
+<section id="about" class="block"><div class="wrap"><h2>Profile summary</h2>
+<p class="lead">Final-year B.Tech Computer Science and Engineering (Artificial Intelligence) student graduating in 2027 with a CGPA of 8.5. Skilled in Python, SQL, Machine Learning, Generative AI, Data Analytics and Web Development, with hands-on experience developing and deploying AI applications, predictive models and responsive websites.</p>
+</div></section>
+<section id="education" class="block alt"><div class="wrap"><h2>Education</h2>
+<div class="grid">
+<article class="card wide"><p class="meta">2023 – 2027</p><h3>B.Tech, Computer Science and Engineering (Artificial Intelligence)</h3><p>Babu Banarasi Das University, Lucknow</p><p class="score">CGPA 8.5 / 10</p></article>
+<article class="card"><h3>Class XII</h3><p class="score">81.6%</p></article>
+<article class="card"><h3>Class X</h3><p class="score">92.8%</p></article></div>
+</div></section>
+<section id="skills" class="block"><div class="wrap"><h2>Technical skills</h2>
+<div class="grid"><article class="card"><h3>Programming languages</h3><ul class="chips"><li>Python</li><li>C</li><li>JavaScript</li><li>SQL</li></ul></article><article class="card"><h3>Generative AI</h3><ul class="chips"><li>Large Language Models</li><li>Retrieval-Augmented Generation</li><li>Prompt Engineering</li><li>Multi-Agent AI</li></ul></article><article class="card"><h3>Machine learning</h3><ul class="chips"><li>Linear Regression</li><li>Decision Tree</li><li>Random Forest</li><li>Gradient Boosting</li><li>Extra Trees</li><li>Scikit-learn</li></ul></article><article class="card"><h3>Data analytics</h3><ul class="chips"><li>Pandas</li><li>NumPy</li><li>Excel</li><li>Power BI</li><li>Matplotlib</li><li>Plotly</li><li>Data Cleaning</li><li>EDA</li></ul></article><article class="card"><h3>Web development</h3><ul class="chips"><li>React.js</li><li>Django</li><li>HTML5</li><li>CSS3</li><li>Streamlit</li></ul></article><article class="card"><h3>Databases</h3><ul class="chips"><li>MySQL</li><li>SQL Queries</li><li>Joins</li><li>Aggregations</li></ul></article><article class="card"><h3>Developer tools</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Google Colab</li><li>Jupyter Notebook</li><li>Vercel</li><li>Render</li></ul></article><article class="card"><h3>Core concepts</h3><ul class="chips"><li>OOP</li><li>DBMS</li><li>SDLC</li><li>Feature Engineering</li><li>Model Evaluation</li></ul></article></div>
+</div></section>
+<section id="projects" class="block alt"><div class="wrap"><h2>Featured projects</h2>
+<div class="grid projects"><article class="card project featured"><i class="fa-solid fa-magnifying-glass-chart icon" aria-hidden="true"></i><h3>OmniResearch AI</h3><p class="meta">Autonomous research and intelligence platform</p><ul class="points"><li>AI research assistant for information collection, document analysis and automated report generation, deployed on Vercel.</li><li>Multi-agent design covering research planning, retrieval, fact-checking and report writing.</li><li>Retrieval-Augmented Generation for context-based responses with source references.</li></ul><ul class="chips"><li>Generative AI</li><li>LLMs</li><li>RAG</li><li>Multi-Agent AI</li></ul><div class="actions"><a class="btn btn-primary" href="https://omniresearch-ai-mu.vercel.app" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a><a class="btn btn-ghost" href="https://github.com/yananya012-svg/OmniResearch" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></article>
+<article class="card project"><i class="fa-solid fa-heart-pulse icon" aria-hidden="true"></i><h3>LifeSync</h3><p class="meta">AI health and lifestyle prediction system</p><ul class="points"><li>Three prediction modules: lifestyle, expenses and electricity.</li><li>About 20,000 records processed with data cleaning, EDA and feature engineering.</li><li>Five regression algorithms compared using R-squared, MAE and RMSE.</li></ul><ul class="chips"><li>Python</li><li>Machine Learning</li><li>Data Analytics</li><li>Streamlit</li></ul><div class="actions"><a class="btn btn-primary" href="https://lifesync-oaqp7rui9auhbu3smmkfx.streamlit.app/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a><a class="btn btn-ghost" href="https://github.com/yananya012-svg/Lifesync" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></article>
+<article class="card project"><i class="fa-solid fa-bag-shopping icon" aria-hidden="true"></i><h3>E-Commerce Web Application</h3><p class="meta">Responsive online storefront</p><ul class="points"><li>Product listings, search, category filters and shopping cart.</li><li>Reusable React components, deployed on Vercel using Git and GitHub.</li></ul><ul class="chips"><li>React.js</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul><div class="actions"><a class="btn btn-primary" href="https://ecommerece-site-j3dp.vercel.app/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a><a class="btn btn-ghost" href="https://github.com/yananya012-svg/ECOMMERECE-SITE" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></article>
+</div>
+</div></section>
+<section id="training" class="block"><div class="wrap"><h2>Professional training</h2>
+<ol class="timeline">
+<li><p class="meta">Jun – Aug 2026</p><h3>Data Science &amp; AI, GRAStech (BBD Campus)</h3><p>90 hours of project-based summer training in Python, machine learning, data analysis and visualization.</p></li>
+<li><p class="meta">Sep 2026</p><h3>Data Analytics &amp; Employability Skills, ICT Academy &amp; Infosys Foundation</h3><p>Finishing School Training in data analytics, communication and employability skills.</p></li>
+<li><h3>Soft Skills Training, Learnovate Enterprises (BBD University)</h3><p>Communication, teamwork, presentation and problem-solving.</p></li></ol>
+</div></section>
+<section id="certifications" class="block alt"><div class="wrap"><h2>Certifications</h2>
+<div class="grid"><article class="card"><h3>Claude Code 101</h3><p>Anthropic, 2026</p><a class="verify" href="https://academy.claude.com/verify/790d2a2c30be0e9a61ad6d8b0a2d4063" target="_blank" rel="noopener">Verify certificate</a></article><article class="card"><h3>Introduction to Generative AI</h3><p>Google Cloud</p></article><article class="card"><h3>Prompt Design in Vertex AI: Challenge Lab</h3><p>Google Cloud</p></article><article class="card"><h3>Python Programming</h3></article><article class="card"><h3>Machine Learning</h3></article><article class="card"><h3>Power BI</h3></article></div>
+</div></section>
+<section id="achievements" class="block"><div class="wrap"><h2>Achievements</h2>
+<div class="grid">
+<article class="card wide"><i class="fa-solid fa-trophy icon" aria-hidden="true"></i><h3>1st Prize, Hackwave Hackathon</h3><p>SMSOTSAV 2026, School of Management Sciences, Lucknow.</p></article>
+<article class="card wide"><i class="fa-solid fa-medal icon" aria-hidden="true"></i><h3>Top 30, IBM Hackveda Hackathon</h3><p>Ranked among the top 30 teams out of 200+ participants.</p></article></div>
+</div></section>
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Let's work together</h2>
+  <p>I am looking for technical internships and entry-level opportunities.<br>Lucknow, Uttar Pradesh, India</p>
+  <div class="actions"><a class="btn btn-primary" href="mailto:yananya012@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> yananya012@gmail.com</a><a class="btn btn-ghost" href="https://www.linkedin.com/in/ananya-yadav-41610229a" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a><a class="btn btn-ghost" href="https://github.com/yananya012-svg" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div>
+</div></section>
+</main>
+<footer><p>© {% now "Y" %} Ananya Yadav</p></footer>
+<script>
+  document.querySelectorAll('.nav nav a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').checked = false));
+</script>
 </body>
-
 </html>
